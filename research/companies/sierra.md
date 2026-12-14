@@ -1,23 +1,22 @@
 # Sierra — Sierra Agent OS
 
-- **Last researched:** 2026-12-06
-- **Category:** Customer service AI agent platform
+- **Last researched:** 2026-12-14
+- **Category:** Customer-service agent platform
 - **Agent relevance:** Highly agentic
+- **Website:** https://sierra.ai
 
 ## Light refresh
-Checked Sierra’s public website and searched public announcement/release references. No specific new, public product behaviour met the evidence threshold for a record change in this pass.
+Reviewed Sierra’s public site, customer-agent product material, and announcements. The public framing continues to emphasize governed customer-service agents, operational oversight, and escalation/handoff. No material new observable UI evidence for a novel agent-state, supervision, or long-running-task pattern was verified in this pass.
 
 ## UX lens retained
-Sierra remains relevant for customer-facing agent design: communicating what an agent can do, operating within defined service boundaries, escalating uncertain or sensitive cases, and preserving human takeover paths. No new feature or pattern was created because existing landscape records already cover these concepts.
+Use Sierra as a trust and handoff benchmark: how the organization scopes the agent, assesses ongoing outcomes, and routes situations that should not remain autonomous.
 
-## Long-running work
-No new public evidence was found to change the existing assessment of asynchronous or persistent task control.
-
-## Evidence checked
-- https://sierra.ai/
+## Sources checked
+- https://sierra.ai
+- https://sierra.ai/platform
+- https://sierra.ai/blog
 
 ## Screenshot candidate
-**Customer-agent handoff or escalation state** — manual capture candidate only; no screenshot is claimed.
+**Operational quality or handoff surface** — show why a customer interaction was escalated and what a human receives. Manual-capture candidate only.
 
-## Screenshot metadata location
-`AI Agents UX Landscape/Sierra/screenshots/`.
+Screenshot metadata folder: `AI Agents UX Landscape/Sierra/screenshots/`.
