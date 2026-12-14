@@ -1,33 +1,22 @@
 # n8n — AI Agent and Agent Builder
 
+- **Last researched:** 2026-12-14
+- **Category:** Workflow automation / agent builder
+- **Agent relevance:** Highly agentic
 - **Website:** https://n8n.io
-- **Category:** Workflow automation with AI-agent nodes
-- **Agent relevance:** Moderately agentic — builders compose tool-using agents within explicit workflows.
-- **Interaction model:** Visual workflow-based / command-assisted.
-- **Long-running work:** Moderate at platform level through queued executions and persisted execution data; user-facing agent recovery controls were not verified in this refresh.
 
-## UX observations
+## Light refresh
+Reviewed n8n’s public documentation, release/announcement surfaces, and current AI Agent documentation. The agent experience remains grounded in explicitly composed workflows: builders choose models, tools, memory, and triggers, then inspect executions through workflow run data. No material, independently documented new UX behaviour required a new landscape Feature or Pattern record in this pass.
 
-- The AI Agent node expresses an agent inside an explicit workflow, connecting model, tools, memory, and downstream actions.
-- Execution views provide run-level status and debugging evidence for workflow behavior.
-- Official docs and release notes checked on 2026-12-07 include queue-mode reliability work around graceful shutdown/resume. This is operational resilience, not verified as an end-user agent pause/resume control.
+## Long-running / async UX
+Existing workflow execution history remains the primary durable activity surface. New explicit pausing, resumable agent checkpoints, or separate long-running-agent control UX was not verified here.
 
-## Reusable pattern mapping
-
-- **Explicit tool/workflow composition**; **inspectable execution trace**; **durable execution resilience** (implementation-level evidence only).
-
-## Evidence
-
+## Sources checked
 - https://docs.n8n.io/advanced-ai/intro-tutorial/
-- https://docs.n8n.io/advanced-ai/ai-agent-node/
-- https://docs.n8n.io/hosting/scaling/queue-mode/
-- https://docs.n8n.io/release-notes/
+- https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.agent/
+- https://n8n.io/changelog/
 
-## Verification boundary
+## Screenshot candidate
+**AI Agent node with model, tools, and memory connections plus execution data** — show the configured scope and observable run outputs. Manual-capture candidate only.
 
-No new distinct end-user agent UX pattern was verified in this refresh.
-
-## Screenshot candidates
-
-Manual capture metadata target: `AI Agents UX Landscape/n8n/screenshots/index.md`.
-- **AI Agent workflow execution** — show agent inputs, connected tools, and execution evidence.
+Screenshot metadata folder: `AI Agents UX Landscape/n8n/screenshots/`.
