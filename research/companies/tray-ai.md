@@ -1,24 +1,22 @@
 # Tray.ai — Merlin Agent Builder
 
-- **Last researched:** 2026-12-06
-- **Category:** Enterprise agent and automation platform
+- **Last researched:** 2026-12-14
+- **Category:** Enterprise integration platform / agent builder
 - **Agent relevance:** Highly agentic
+- **Website:** https://tray.ai
 
 ## Light refresh
-Checked public Tray.ai product/documentation sources and announcement search. No material new, publicly verifiable agent-interaction behaviour was found in this pass.
+Reviewed Tray.ai’s public product, documentation, and release/announcement material. Public evidence continues to emphasize enterprise agent building on top of integrations, governance, and operational observability. No material new UX evidence for user-visible async progress, interruption, or recovery was verified.
 
-## UX focus retained
-Merlin Agent Builder remains relevant for governed agent construction in an integration platform: defining a task, supplying connected-system context, executing actions through enterprise tooling, and reviewing governed outcomes. The detailed canonical analysis remains in Notion.
+## UX lens retained
+Treat the agent builder as an iPaaS control surface: examine which tool permissions and integrations are selected, how an agent’s execution is traced, and how enterprise controls constrain deployment.
 
-## Pattern treatment
-No new Features or Patterns were added; existing approval, execution-trace, authority, and async-control-plane patterns cover the relevant semantics pending more specific public UI evidence.
-
-## Evidence checked
-- https://tray.ai/
+## Sources checked
+- https://tray.ai
 - https://tray.ai/documentation
+- https://tray.ai/blog
 
 ## Screenshot candidate
-**Agent builder configuration and deployment controls** — manual capture candidate only; no screenshot is claimed.
+**Merlin agent configuration linked to integrations/tools** — show the relationship between agent scope and available actions. Manual-capture candidate only.
 
-## Screenshot metadata location
-`AI Agents UX Landscape/Tray.ai/screenshots/`.
+Screenshot metadata folder: `AI Agents UX Landscape/Tray.ai/screenshots/`.
