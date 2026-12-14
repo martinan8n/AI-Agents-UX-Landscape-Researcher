@@ -1,29 +1,22 @@
-# Lindy
+# Lindy — Lindy
 
-- **Last researched:** 2026-12-06
-- **Company:** Lindy
-- **Product:** Lindy
-- **Category:** AI agent workflow automation
-- **Agent relevance:** Highly agentic.
+- **Last researched:** 2026-12-14
+- **Category:** Agent-first assistant builder
+- **Agent relevance:** Highly agentic
+- **Website:** https://www.lindy.ai
 
-## Refresh finding
-Checked Lindy’s public site/help resources and a recent-announcement search. The public materials continue to position Lindy as an agent builder that connects work tools and performs multi-step business tasks. This pass found no sufficiently specific new public interaction behaviour to create a feature or pattern record without duplicating existing landscape concepts.
+## Light refresh
+Reviewed Lindy’s public blog/release material and product documentation for changes since the prior record. Public materials continue to frame Lindy as an instruction-led assistant/agent builder with connected-tool execution, routing, and human supervision. Browser-oriented task execution and approval-oriented examples reinforce existing control and trace patterns, but no separately verifiable UX mechanism warranted a new Feature or Pattern record today.
 
-## Agent UX lens
-- **Goal and context:** users configure an agent and its connected-tool context.
-- **Execution:** work may span external services rather than a single chat turn.
-- **Control and trust:** the central research questions remain delegated credentials, tool/action visibility, and escalation when agent output needs review.
-- **Long-running work:** not newly verified in this pass beyond the product’s multi-step automation framing.
+## Long-running / async UX
+Existing durable task/activity and human-review research remains applicable. New explicit pause/resume or checkpoint behaviour was not verified in this pass.
 
-## Pattern treatment
-No new pattern was created. Existing patterns such as durable async task control plane, inspectable execution trace, authority separated from agent autonomy, and side-effect-aware approval gate remain the appropriate semantic references when verified in product UI.
-
-## Evidence checked
-- https://www.lindy.ai/
-- https://www.lindy.ai/help
+## Sources checked
+- https://www.lindy.ai/blog
+- https://www.lindy.ai/blog/browser-tasks
+- https://www.lindy.ai/blog/setting-up-approval-workflows-in-lindy
 
 ## Screenshot candidate
-**Agent configuration and connected-tool context** — manual capture candidate for delegated credentials and supervision UX; no screenshot is claimed.
+**Approval workflow configuration** — show the rule that routes a consequential agent action to a person. Manual-capture candidate only.
 
-## Screenshot metadata location
-`AI Agents UX Landscape/Lindy/screenshots/`.
+Screenshot metadata folder: `AI Agents UX Landscape/Lindy/screenshots/`.
