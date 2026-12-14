@@ -1,24 +1,22 @@
 # Lovable — Lovable Agent Mode
 
-- **Last researched:** 2026-12-06
-- **Category:** AI software development
+- **Last researched:** 2026-12-14
+- **Category:** AI app builder
 - **Agent relevance:** Highly agentic
+- **Website:** https://lovable.dev
 
 ## Light refresh
-Checked Lovable public product/documentation sources and recent public announcement references. This pass did not establish a material new interaction pattern beyond the existing plan-to-build-and-preview framing.
+Reviewed Lovable’s public product/docs and announcement surfaces. The observable interaction remains plan/request → generate → preview → iterate, with the generated app as the primary review artifact. No new, independently documented checkpoint, background-resume, or recovery control was found in this pass.
 
 ## UX lens retained
-Lovable remains useful prior art for an agent that turns application goals into generated artifacts, presents a live result, and supports iterative direction. The UX questions are the visibility of an intended plan, how changes are reviewed, and whether users can intervene or roll back.
+Lovable remains prior art for turning a natural-language goal into a concrete, immediately previewable software artifact, then supporting conversational iteration against that artifact.
 
-## Pattern treatment
-No new Feature or Pattern was created. Existing plan checkpoints, isolated apply-or-discard review, inspectable execution trace, and repair-loop review records are retained as semantic references.
-
-## Evidence checked
-- https://lovable.dev/
-- https://docs.lovable.dev/
+## Sources checked
+- https://lovable.dev
+- https://docs.lovable.dev
+- https://lovable.dev/blog
 
 ## Screenshot candidate
-**Generated application preview with an iteration prompt** — manual capture candidate only; no screenshot is claimed.
+**Generated app preview beside the prompt conversation** — show the artifact as an iteration and review surface. Manual-capture candidate only.
 
-## Screenshot metadata location
-`AI Agents UX Landscape/Lovable/screenshots/`.
+Screenshot metadata folder: `AI Agents UX Landscape/Lovable/screenshots/`.
