@@ -4,14 +4,14 @@
 - **Category:** No-code AI automation and agent builder
 - **Agent relevance:** Highly agentic — agents and subagents can choose tools within configured authority and budget limits.
 - **Interaction model:** Workflow-based / workspace-based.
-- **Long-running work:** Moderate to extensive: run logs, non-blocking subagents, pausing for approval or budget, and resumption.
+- **Long-running work:** Moderate to extensive: run logs, non-blocking subagents, pauses for approval or budget, resumption, and unattended-work escalation.
 
 ## UX observations
 
 - The run log exposes agent activity and tool execution rather than only a final answer.
 - Users can configure tool permissions and require approval for actions; budget limits can pause work.
 - Context compaction and non-blocking subagents address longer task execution.
-- Current official changelog and docs were checked on 2026-12-07; no additional distinct UX pattern beyond the established authority, budget, trace, and async-control behavior was verified.
+- When users are not watching a task, Gumloop can route the agent’s questions to Slack or Microsoft Teams; pending questions and approvals are surfaced in a dedicated inbox above the composer. This makes the next required human action visible without requiring continuous run-log monitoring.
 
 ## Reusable pattern mapping
 
@@ -25,4 +25,4 @@
 ## Screenshot candidates
 
 Manual capture metadata target: `AI Agents UX Landscape/Gumloop/screenshots/index.md`.
-- **Agent run log and approval request** — show current tool, pending decision, and configured authority.
+- **Agent run log, pending question, and approval request** — show current tool, a task waiting for human input, and configured authority.
