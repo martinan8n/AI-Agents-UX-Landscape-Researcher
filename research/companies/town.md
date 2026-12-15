@@ -11,7 +11,7 @@
 - Town maintains context over tasks and supports asynchronous work that can be revisited.
 - Tasks can preserve progress between steps; artifact editing lets a user inspect and alter an intermediate result.
 - Tool-level approval and read-only override concepts provide bounded delegated authority, complemented by action history.
-- Current official updates/docs were checked on 2026-12-07. No materially new, separately verified interaction pattern was found beyond the established durable-task and per-tool-control behavior.
+- Official updates and documentation were checked on 2026-12-15; no materially new, separately verifiable interaction pattern was found beyond the existing durable-task and per-tool-control behavior.
 
 ## Reusable pattern mapping
 
