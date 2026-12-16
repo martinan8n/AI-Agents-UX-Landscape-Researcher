@@ -1,23 +1,28 @@
-# Automation Anywhere — agentic process automation
+# Automation Anywhere
 
-- **Website:** https://www.automationanywhere.com/
-- **Category:** Enterprise automation and agent orchestration
-- **Last researched:** 2026-12-05
+- **Website:** https://www.automationanywhere.com
+- **Category:** Enterprise automation and agent-orchestration platform
+- **Agent relevance:** Highly agentic — combines automation assets with governed agent capabilities.
+- **Interaction model:** Workflow- and workspace-based enterprise control plane.
+- **Long-running work:** Extensive — production automation operations require persistent monitoring and operational controls.
 
-## Refresh finding
+## Refresh — 2026-12-16
 
-Official release notes were checked. The material available in this light refresh concerned Automation Co-Pilot and process automation configuration; no new distinct agent-UX pattern was verified beyond the existing landscape record.
+Official documentation, product pages, and announcement surfaces were checked. No material, publicly verifiable interaction change was found that adds a distinct landscape feature or reusable UX pattern.
 
-## Agent UX lens
+## Existing UX focus
 
-Automation Anywhere remains relevant to controlled handoffs between automation, agents, and human governance. This refresh did not verify a new end-user long-running task progress, pause/resume, or recovery experience.
+- Governed automation-to-agent orchestration remains relevant to authority separation, execution history, and exception handling.
+- No new publicly documented checkpoint, pause/resume, review-gate, or identity-control interaction was verified in this refresh.
 
 ## Sources checked
 
-- https://docs.automationanywhere.com/bundle/enterprise-v2019/page/release-notes.html
-- https://www.automationanywhere.com/products/ai-agent-studio
-- Public announcement search on 2026-12-05.
+- https://docs.automationanywhere.com
+- https://www.automationanywhere.com/products
+- https://www.automationanywhere.com/company/newsroom
 
-## Screenshot metadata
+## Screenshot candidates
 
-See `AI Agents UX Landscape/Automation Anywhere/screenshots/index.md`.
+Manual-capture metadata folder: `AI Agents UX Landscape/Automation Anywhere/screenshots/`.
+
+- **Operations or orchestration run view** — capture an official UI only if it exposes agent status, exceptions, and an intervention mechanism together.
