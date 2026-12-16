@@ -1,34 +1,28 @@
-# LangChain — LangGraph
+# LangChain / LangGraph
 
 - **Website:** https://langchain-ai.github.io/langgraph/
 - **Category:** Agent orchestration framework
-- **Agent relevance:** Highly agentic — code-defined graphs execute multi-step tool-using work with persisted state and human interruption.
-- **Interaction model:** Code-first / workflow-based; host applications supply the end-user UX.
-- **Long-running work:** Extensive at framework level: interrupt/resume and checkpoint persistence.
+- **Agent relevance:** Highly agentic — graph-based, stateful multi-step agent execution with persistence and human-in-the-loop primitives.
+- **Interaction model:** Developer framework plus operational tooling.
+- **Long-running work:** Extensive — durable execution, persisted state, checkpoints, and resumability are central capabilities.
 
-## UX observations
+## Refresh — 2026-12-16
 
-- **State, recovery, and control:** `interrupt()` persists graph state until external input arrives; `Command(resume=...)` continues the same thread. Checkpoints retain state and pending writes.
-- **2026-12-07 refresh:** Current official LangGraph documentation and release material were checked. The research found continuing framework-level support for checkpointed interruption, tool-call review, state persistence, and streaming; no newly verified end-user control surface was found because the host application designs it.
+Official LangGraph documentation, release surfaces, and announcement searches were checked. No new material interaction evidence was verified beyond the established coverage of durable state, checkpoints, interrupt/resume, and inspectable execution.
 
-## Reusable pattern mapping
+## Existing UX focus
 
-- **Durable async task control plane** — persisted execution can wait and resume rather than restart.
-- **Side-effect-aware approval gate** — host applications can intercept, approve, edit, or reject tool calls.
-- **Inspectable execution trace** — streaming and persisted execution state are implementation primitives, not a verified product UI.
+- Checkpoint persistence supports pause/resume and recovery in multi-step execution.
+- Human-in-the-loop interrupts remain the core control boundary for actions requiring intervention.
 
-## Evidence
+## Sources checked
 
-- https://langchain-ai.github.io/langgraph/concepts/breakpoints/
-- https://langchain-ai.github.io/langgraph/how-tos/human_in_the_loop/review-tool-calls/
-- https://langchain-ai.github.io/langgraph/reference/checkpoints/
+- https://langchain-ai.github.io/langgraph/
+- https://docs.langchain.com
 - https://github.com/langchain-ai/langgraph/releases
-
-## Verification boundary
-
-Documented framework behavior; user-facing progress, intervention, and recovery UX remains host-product dependent.
 
 ## Screenshot candidates
 
-Manual capture metadata target: `AI Agents UX Landscape/LangChain/screenshots/index.md`.
-- **Human-in-the-loop tool-call review** — show interrupt, tool arguments, and resume decision; lifecycle: approval/recovery.
+Manual-capture metadata folder: `AI Agents UX Landscape/LangChain/screenshots/`.
+
+- **Interrupted graph awaiting human input** — capture the checkpoint/interrupt state and the user’s resume path when shown in an official interface.
