@@ -1,22 +1,29 @@
-# Anthropic — Claude agentic products
+# Anthropic
 
-- **Products:** Claude Cowork, Claude Agent SDK, Claude Code
-- **Last researched:** 2026-12-05
+- **Website:** https://www.anthropic.com
+- **Product:** Claude agentic products, Claude Code, and agent tooling
+- **Category:** Frontier-model and agentic-product platform
+- **Agent relevance:** Highly agentic — products support multi-step coding and computer-use workflows with tool execution.
+- **Interaction model:** Conversational and workspace-based.
+- **Long-running work:** Moderate to extensive depending on product/runtime.
 
-## Refresh finding
+## Refresh — 2026-12-16
 
-The checked official Claude Code release notes and Anthropic announcements did not produce a material, publicly verifiable change to the existing landscape record during this refresh.
+Official documentation, product announcements, and release surfaces were checked. No material, publicly verifiable UX change was found that warrants a new feature or reusable-pattern record beyond the existing evidence for tool visibility, approvals, and human intervention.
 
-## Agent UX lens
+## Existing UX focus
 
-Claude’s agentic products remain relevant for tool use, coding execution, and computer-use boundaries. This refresh did not verify a new long-running-task control, durable progress surface, or recovery pattern.
+- Tool use and computer-use workflows remain the relevant lenses for authority boundaries and intervention.
+- Activity visibility and review of agent-authored changes remain mapped to the existing inspectable-trace and human-control pattern corpus.
 
 ## Sources checked
 
-- https://docs.anthropic.com/en/release-notes/claude-code
+- https://docs.anthropic.com
 - https://www.anthropic.com/news
-- Public announcement search on 2026-12-05.
+- https://www.anthropic.com/claude
 
-## Screenshot metadata
+## Screenshot candidates
 
-See `AI Agents UX Landscape/Anthropic/screenshots/index.md`.
+Manual-capture metadata folder: `AI Agents UX Landscape/Anthropic/screenshots/`.
+
+- **Agent tool-use or coding review state** — capture only when an official UI source exposes tool activity plus a user review/control surface.
