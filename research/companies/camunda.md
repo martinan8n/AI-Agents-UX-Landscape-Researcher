@@ -1,31 +1,28 @@
-# Camunda — AI Agent connector and AI Agent Task
+# Camunda
 
-- **Website:** https://camunda.com/
-- **Category:** Governed agentic process orchestration
-- **Last researched:** 2026-12-05
+- **Website:** https://camunda.com
+- **Category:** Process orchestration with AI-agent tasks
+- **Agent relevance:** Highly agentic in controlled-process use cases — agent tasks run inside explicit process models and operational controls.
+- **Interaction model:** Workflow/process-model based.
+- **Long-running work:** Extensive — process instances persist state and expose operational work over time.
 
-## Refresh finding
+## Refresh — 2026-12-16
 
-Camunda 8.10 release information documents real-time AI-agent visibility and productized AI Agent Task migration. This is material for the landscape because it strengthens an existing traceability/control pattern inside a business-process context.
+Official documentation, release notes, and announcement surfaces were checked. No additional material UX change was verified beyond prior evidence for AI Agent Tasks and real-time agent visibility. The existing **Inspectable execution trace** record remains the correct pattern mapping.
 
-## Agent UX observations
+## Existing UX focus
 
-- Agent activity is surfaced in real time through operational monitoring rather than hidden behind a generic loading state.
-- AI Agent Tasks package agent work into controlled BPMN process structures, retaining explicit process boundaries and operational visibility.
-- This represents moderate asynchronous support: process work can persist and be monitored, but a consumer-style agent task inbox was not verified.
-
-## Reusable pattern
-
-| Pattern | Frequency | Evidence |
-|---|---:|---|
-| Inspectable execution trace | 24 | https://docs.camunda.io/docs/next/reference/announcements/release-notes/810/ |
+- Agent work is embedded in a process context, making it possible to relate automated activity to a durable process instance.
+- Human tasks, exception paths, and operational monitoring remain the key interaction lenses.
 
 ## Sources checked
 
-- https://docs.camunda.io/docs/next/reference/announcements/release-notes/810/
-- https://docs.camunda.io/docs/components/modeler/bpmn/ai-agent-task/
-- Public announcement search on 2026-12-05.
+- https://docs.camunda.io
+- https://camunda.com/blog
+- https://camunda.com/release-notes
 
-## Screenshot metadata
+## Screenshot candidates
 
-See `AI Agents UX Landscape/Camunda/screenshots/index.md`.
+Manual-capture metadata folder: `AI Agents UX Landscape/Camunda/screenshots/`.
+
+- **AI Agent Task in an operating process** — show process state, agent-task activity, and the human/exception path where available.
