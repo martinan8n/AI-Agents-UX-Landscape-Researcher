@@ -1,46 +1,34 @@
 # Amazon Web Services — Amazon Bedrock AgentCore
 
 - **Website:** https://aws.amazon.com/bedrock/agentcore/
-- **Category:** Enterprise agent build, deployment, and governance platform
-- **Agent relevance:** Highly agentic
-- **Last researched:** 2026-12-05
+- **Category:** Enterprise agent runtime, deployment, governance, and observability platform
+- **Agent relevance:** Highly agentic — provides runtime components for deployed agents, including identity, tool execution, memory, evaluation, and observability.
+- **Interaction model:** Workspace- and API-based operational control plane.
+- **Long-running work:** Extensive — sessions, traces, evaluation, and cloud operations support persistent deployment monitoring.
 
-## Product and interaction model
+## Refresh — 2026-12-16
 
-Amazon Bedrock AgentCore provides managed runtime, identity, gateway, memory, observability, evaluation, and registry services for production agents. Its interaction model is developer-platform and background-asynchronous: builders configure runtime and controls rather than operate a single consumer-facing task monitor.
+AWS documentation and announcements were checked. AgentCore observability documents trace- and session-level cost visibility, including token/cost telemetry and CloudWatch-compatible monitoring. This adds evidence to the existing **Inspectable execution trace** pattern rather than creating a duplicate cost pattern: operational review can associate agent activity with consumption.
 
-## Evidence-backed UX observations
+## Agent UX observations
 
-- A hosted **Consent Portal** lets end users review and approve delegated access before the agent proceeds.
-- Lifecycle hooks can allow or deny an invocation or tool call synchronously; non-blocking hooks notify external systems.
-- Registry, observability, evaluation, and recommendations expose an operational control plane around deployed agents.
-- Runtime sessions, persistent interactive shells, and streamed responses support ongoing work. A durable end-user task dashboard was not verified.
+- Trace and session views help operators inspect what an agent did across a multi-step execution.
+- Cost/usage telemetry extends that trace from correctness and tool activity into operating-cost review.
+- Monitoring thresholds support governance after deployment, but the public evidence reviewed does not establish an in-product human approval gate for each cost event.
 
-## Reusable UX patterns
+## Reusable pattern mapping
 
-| Pattern | Frequency | Lifecycle | Evidence |
-|---|---:|---|---|
-| Side-effect-aware approval gate | 27 | Request approval / use tools | https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html |
-| Inspectable execution trace | 24 | Execute / review | https://aws.amazon.com/bedrock/agentcore/ |
-| Authority separated from agent autonomy | 16 | Delegate access / execute | https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html |
+- **Inspectable execution trace** — strengthened evidence: traces/sessions include operational cost signals.
+- **Budget circuit breaker** — related existing pattern; no new evidence here that AgentCore automatically halts work at a user-set budget.
 
-## Feature: Hosted consent portal
+## Evidence
 
-**Problem:** an agent needs delegated access to a user-owned connected service.
-
-**Solution:** a hosted authorization step presents requested access for user approval before the agent acts.
-
-**Confidence:** High (documented).
-
-## State, control, and recovery
-
-The platform documents runtime and tool controls, lifecycle events, observability, and evaluation. It does not verify a consumer-oriented plan preview, pause/resume interaction, or task-level recovery UI.
-
-## Screenshot metadata
-
-See `AI Agents UX Landscape/Amazon Web Services/screenshots/index.md`.
-
-## Sources checked
-
-- https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html
+- https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html
 - https://aws.amazon.com/bedrock/agentcore/
+- https://aws.amazon.com/about-aws/whats-new/
+
+## Screenshot candidates
+
+Manual-capture metadata folder: `AI Agents UX Landscape/Amazon Web Services/screenshots/`.
+
+- **Trace or session cost view** — capture tool/activity trace with token or cost information, so the link between execution and operating cost is visible.
