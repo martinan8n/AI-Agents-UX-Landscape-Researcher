@@ -1,34 +1,31 @@
 # Cursor — Agent and Cloud Agents
 
+## Product
 - **Website:** https://cursor.com
 - **Category:** Agentic coding environment
-- **Agent relevance:** Highly agentic — an agent can plan, modify code, use development tools, and run cloud work that returns for review.
-- **Research date:** 2026-12-09
+- **Primary use case:** Plan, implement, test, and deliver software changes locally or in remote cloud environments.
+- **Agent relevance:** Highly agentic — agents plan and modify code, use development tools, and perform cloud work that returns for review.
+- **Last researched:** 2026-12-18
 
-## Interaction and lifecycle
-Users delegate a coding goal from the editor or cloud-agent surface, supply repository context and constraints, observe progress, review produced changes, then apply, iterate, or reject them. Cloud execution separates task duration from active foreground use.
+## Interaction model and lifecycle
+Users delegate a coding goal from the editor or Cloud Agent surface, supply repository context and constraints, observe progress, review resulting changes, and then apply, iterate, or reject them. Cloud execution separates lengthy work from foreground editor use.
 
-## UX observations
-- **Cloud-agent progress and result review:** makes background coding work a persistent, inspectable task rather than an opaque wait.
-- **Diff/PR-style change review:** preserves a human decision point between generated work and incorporation.
-- **Shared steering and team identity:** current public release notes describe collaborative control and team service-account support; this is evidence that agent authority and the individual prompting it can be separated.
+## Agent UX observations
+- **Cloud-agent progress and result review:** Background coding work remains a persistent, inspectable task rather than an opaque wait.
+- **Reviewable change artifact:** Diff/PR-style review preserves a human decision point between generated work and incorporation.
+- **Authority separated from agent autonomy:** Recent release material documents shared steering and team service-account support, distinguishing collaboration/agent authority from the single user who prompts it.
+- **Live correction surface:** December editor updates document live task steering, enabling users to redirect an active coding task without discarding the task context.
 
-## State, control, and recovery
-Progress and completed work are inspectable; review happens through code changes rather than prose only. Users can redirect the work through follow-up instructions and choose whether to accept changes. The checked material does not verify a general-purpose checkpoint/resume guarantee.
+## Long-running work
+**Moderate.** Cloud Agents retain task progress and return work for review; the sources checked do not establish a universal pause/resume guarantee.
 
-## Reusable patterns
-| Pattern | Lifecycle | Evidence | Confidence |
-|---|---|---|---|
-| Parallel worker progress rollup | Execute / Communicate progress / Review | https://cursor.com/changelog | High |
-| Reviewable change artifact | Review / Confirm | https://docs.cursor.com/cloud-agents | High |
-| Authority separated from agent autonomy | Define authority / Execute / Review | https://cursor.com/changelog | Medium |
-
-## Evidence checked
+## Evidence checked (2026-12-18)
 - https://cursor.com/changelog
 - https://docs.cursor.com/cloud-agents
+- https://cursor.com/changelog/agent-steering
+- https://cursor.com/changelog/agent-team-service-accounts
 
-## Screenshot candidate
-**Cloud Agent task with progress and a reviewable change set** — show task state, workstream status, and the handoff to diff/PR review.
-
-## Refresh note
-Current release material added evidence for collaborative steering and team-scoped service identity. It strengthens an existing landscape pattern; no duplicate pattern record was created.
+## Screenshot candidates
+1. **Cloud Agent task** — task state, workstream status, and a reviewable change set.
+2. **Live steering** — active task context plus a user instruction that redirects execution.
+3. **Diff/PR review** — generated change artifact before incorporation.
