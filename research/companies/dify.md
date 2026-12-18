@@ -1,33 +1,32 @@
 # Dify — Workflow Studio
 
+## Product
 - **Website:** https://dify.ai
 - **Category:** Open-source/self-hosted agent and workflow builder
-- **Agent relevance:** Highly agentic — users compose LLM applications and multi-step workflows with model/tool nodes rather than delegating an unbounded background worker.
-- **Research date:** 2026-12-09
+- **Primary use case:** Build and deploy agentic AI applications, workflows, and backend automations.
+- **Agent relevance:** Highly agentic — builders compose model and tool nodes into multi-step applications rather than delegating to an unbounded background worker.
+- **Last researched:** 2026-12-18
 
-## Interaction and lifecycle
-Users build a workflow on a visual canvas, provide prompts, inputs, model choices and tool configuration, then test and publish it. Observable lifecycle is: define → configure context/tools → execute → inspect outputs/logs → edit and rerun → publish. Long-running autonomous task control is not verified in the checked public release material.
+## Interaction model and lifecycle
+**Workflow-based.** Users build a workflow on a visual canvas, configure prompts, inputs, models, context, and tools, test it, inspect outputs/logs, revise, then publish. Verified lifecycle: define → configure context/tools → execute → inspect → edit/rerun → publish.
 
-## UX observations
-- **Visual workflow composition:** keeps multi-step agent logic inspectable and editable before deployment.
-- **Test-and-iterate loop:** supports review of an execution result before a workflow is relied upon in production.
-- **Self-hosting and model configuration:** puts environment and model choice under the builder’s control, increasing configuration responsibility.
+## Agent UX observations
+- **Inspectable visual workflow:** Multi-step logic is explicit and editable before deployment.
+- **Test before publish:** The test-and-iterate loop provides a review point before a workflow is relied upon in production.
+- **Collaborative agent-building surface:** December material describes real-time workflow collaboration and the ability to work with external agents on the shared canvas. This is evidence of collaboration around an inspectable orchestration artifact, not evidence of a general autonomous background-task control plane.
+- **Self-hosting and model configuration:** Environment and model choice remain builder-controlled, increasing configuration responsibility.
 
-## State, control, and recovery
-Canvas structure communicates intended execution; run output/log views provide post-execution evidence. Users retain control through editing, testing and rerunning. Public material checked did not verify pause/resume or durable background-task checkpoints.
+## Long-running work
+**Limited.** Canvas-based test/rerun and run logs are documented. Durable autonomous-task pause/resume or checkpoint recovery was not verified.
 
-## Reusable patterns
-| Pattern | Lifecycle | Evidence | Confidence |
-|---|---|---|---|
-| Inspectable visual workflow | Define / Plan / Review | https://docs.dify.ai/en/guides/workflow | High |
-| Test before publish | Execute / Review / Confirm | https://docs.dify.ai/en/guides/workflow | High |
-
-## Evidence checked
+## Evidence checked (2026-12-18)
 - https://github.com/langgenius/dify/releases
 - https://docs.dify.ai/en/guides/workflow
+- https://dify.ai/blog/dify-weekly-product-updates-dec-17-2026
 
 ## Screenshot candidates
-1. **Workflow canvas and test output** — show nodes, configured inputs, and a completed run; illustrates pre-publication inspection. Source: https://docs.dify.ai/en/guides/workflow
+1. **Collaborative workflow canvas** — nodes, configured inputs, collaborators/external-agent interaction, and a completed test run.
+2. **Test output and iteration** — workflow output/logs beside editable node configuration.
 
-## Refresh note
-No materially new, publicly verifiable agent-UX change was identified after the previous record date in the checked release and documentation sources.
+## Verification boundary
+The sources do not establish user-facing controls for pausing, resuming, or recovering a durable autonomous task.
