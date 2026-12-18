@@ -1,30 +1,31 @@
 # Flowise — Agentflow
 
+## Product
 - **Website:** https://flowiseai.com
 - **Category:** Open-source low-code agent-flow builder
-- **Agent relevance:** Highly agentic — Agentflow models multi-step agent workflows with tool and state configuration.
-- **Research date:** 2026-12-09
+- **Primary use case:** Historically, build stateful single- and multi-agent workflows with tool use.
+- **Agent relevance:** Historical product reference — Agentflow modeled multi-step agent workflows with tool and state configuration.
+- **Last researched:** 2026-12-18
 
-## Interaction and lifecycle
-A builder defines an Agentflow graph, configures models/tools and inputs, runs it, reads execution output, and edits/reruns. The checked release material describes builder and runtime improvements; it does not verify user-facing pause/resume controls for a durable autonomous task.
+## Interaction model and lifecycle
+A builder defines an Agentflow graph, configures models/tools/inputs, runs it, reads output, and edits/reruns. The prior public materials establish graph-based orchestration and output inspection; they do not establish user-facing durable-task pause/resume.
 
-## UX observations
-- **Graph-based agent definition:** makes orchestration and potential handoffs visible as editable nodes.
-- **Execution inspection:** supports diagnosing a flow from its run output rather than treating the agent as a black box.
-- **Self-hosted deployment option:** exposes infrastructure choice but leaves operational setup with the user/team.
+## UX observations retained for landscape reference
+- **Graph-based agent definition:** Orchestration and potential handoffs are visible as editable nodes.
+- **Execution inspection:** Run output supports diagnosing a flow rather than treating the agent as a black box.
+- **Self-hosted deployment option:** Infrastructure choice remains with the user/team.
 
-## Reusable patterns
-| Pattern | Lifecycle | Evidence | Confidence |
-|---|---|---|---|
-| Inspectable visual workflow | Define / Plan / Review | https://docs.flowiseai.com/using-flowise/agentflow | High |
-| Run, inspect, revise | Execute / Review / Recover | https://docs.flowiseai.com/using-flowise/agentflow | Medium |
+## Status update
+Flowise announced a planned end-of-life path in March 2026, then archived the public repository on 2026-08-13. This record is retained as a historical UX reference; no ongoing product evolution should be inferred from older documentation.
 
-## Evidence checked
+## Long-running work
+**Not verified / historical.** Prior release and documentation checks did not establish a durable autonomous-task control plane.
+
+## Evidence checked (2026-12-18)
 - https://github.com/FlowiseAI/Flowise/releases
 - https://docs.flowiseai.com/using-flowise/agentflow
+- https://github.com/FlowiseAI/Flowise/discussions/5552
+- https://github.com/FlowiseAI/Flowise
 
 ## Screenshot candidate
-**Agentflow canvas with a completed run** — nodes, data paths, and output should be visible together to show the review loop.
-
-## Refresh note
-No distinct cross-landscape pattern was added; public changes checked did not establish a new long-running-task control interaction.
+**Historical Agentflow canvas with completed run** — nodes, data paths, and output together to illustrate the inspect-and-revise loop.
