@@ -1,22 +1,32 @@
-# Lindy — Lindy
+# Lindy — AI employee platform
 
-- **Last researched:** 2026-12-14
-- **Category:** Agent-first assistant builder
-- **Agent relevance:** Highly agentic
-- **Website:** https://www.lindy.ai
+**Research status:** Refreshed 2026-12-20  
+**Website:** https://www.lindy.ai/  
+**Category:** Agent-first work assistant
 
-## Light refresh
-Reviewed Lindy’s public blog/release material and product documentation for changes since the prior record. Public materials continue to frame Lindy as an instruction-led assistant/agent builder with connected-tool execution, routing, and human supervision. Browser-oriented task execution and approval-oriented examples reinforce existing control and trace patterns, but no separately verifiable UX mechanism warranted a new Feature or Pattern record today.
+## Agent relevance
+**Highly agentic.** Lindy supports instructed assistants that can use connected services and perform multi-step work. The UX exposes agent behavior through task activity, reviews for consequential actions, and operational controls.
 
-## Long-running / async UX
-Existing durable task/activity and human-review research remains applicable. New explicit pause/resume or checkpoint behaviour was not verified in this pass.
+## Interaction and lifecycle
+- **Model:** Conversational and task-based.
+- **Observed lifecycle:** instruct agent → connect/select tools and context → execute multi-step task → display chronological activity → request confirmation for consequential action or show result → iterate.
+- **Human control:** draft/confirmation mechanisms preserve review for side-effecting actions; deployment and workspace controls scope where work can occur.
 
-## Sources checked
-- https://www.lindy.ai/blog
-- https://www.lindy.ai/blog/browser-tasks
-- https://www.lindy.ai/blog/setting-up-approval-workflows-in-lindy
+## Materially refreshed evidence
+December 2026 release notes add finer operational visibility and controls, including a conversational way to ask why a task cost what it cost, expanded configurable agent skills, channel-specific bot configuration, and API key management. These extend existing **Live chronological task activity**, **Draft confirmation for side-effect actions**, **Authority separated from agent autonomy**, and **Inspectable execution trace** records; they do not establish a new distinct cross-product pattern.
 
-## Screenshot candidate
-**Approval workflow configuration** — show the rule that routes a consequential agent action to a person. Manual-capture candidate only.
+## State, trust, and recovery
+- Activity UI offers a chronological account of task progress.
+- Asking for cost rationale gives users a diagnostic explanation path rather than only an aggregate spend number.
+- Confirmation-before-send/review behavior supports control at the side-effect boundary.
 
-Screenshot metadata folder: `AI Agents UX Landscape/Lindy/screenshots/`.
+## Long-running work
+**Moderate.** Agents can conduct work through connected services over time; the refreshed sources emphasize inspectable activity and operating controls rather than a newly verified background task-control surface.
+
+## Evidence
+- Documented — https://www.lindy.ai/changelog (December 2026 entries)
+- Documented — https://www.lindy.ai/blog
+- Documented — https://www.lindy.ai/docs
+
+## Screenshot candidates
+Manual capture candidates remain a task activity timeline, a send/action confirmation state, and the cost-rationale conversation. No screenshot is claimed or stored in this record.
