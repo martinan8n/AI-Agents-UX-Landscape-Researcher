@@ -1,22 +1,32 @@
-# Lovable — Lovable Agent Mode
+# Lovable — AI application builder
 
-- **Last researched:** 2026-12-14
-- **Category:** AI app builder
-- **Agent relevance:** Highly agentic
-- **Website:** https://lovable.dev
+**Research status:** Refreshed 2026-12-20  
+**Website:** https://lovable.dev/  
+**Category:** Agent-first application building
 
-## Light refresh
-Reviewed Lovable’s public product/docs and announcement surfaces. The observable interaction remains plan/request → generate → preview → iterate, with the generated app as the primary review artifact. No new, independently documented checkpoint, background-resume, or recovery control was found in this pass.
+## Agent relevance
+**Highly agentic.** Lovable takes natural-language product intent and performs multi-step application creation and iteration, returning a running artifact for review rather than only generated code.
 
-## UX lens retained
-Lovable remains prior art for turning a natural-language goal into a concrete, immediately previewable software artifact, then supporting conversational iteration against that artifact.
+## Interaction and lifecycle
+- **Model:** Conversational workspace-based app building.
+- **Observed lifecycle:** state product goal → agent implements → inspect live preview → request changes → test/review → publish or continue.
+- **Human control:** the live artifact supplies a concrete review point; users steer subsequent changes through the workspace.
 
-## Sources checked
-- https://lovable.dev
-- https://docs.lovable.dev
-- https://lovable.dev/blog
+## Materially refreshed evidence
+December 2026 product updates document native mobile builds plus cloud-based device previews. This reinforces the existing **Workspace-grounded result review** feature and **Inspectable execution trace / reviewable artifact** approach: the agent’s outcome is reviewed in an executable preview, now across more target environments. It is not a distinct new reusable pattern.
 
-## Screenshot candidate
-**Generated app preview beside the prompt conversation** — show the artifact as an iteration and review surface. Manual-capture candidate only.
+## State, trust, and recovery
+- A live preview translates an otherwise opaque generation process into a reviewable product state.
+- Device previews make outcome evaluation more contextual before users proceed with further edits or publication.
+- The checked material does not verify a new mid-execution approval, pause, or recovery control.
 
-Screenshot metadata folder: `AI Agents UX Landscape/Lovable/screenshots/`.
+## Long-running work
+**Limited to Moderate.** Implementation may span multiple turns and return a persistent preview, but the current public evidence does not establish a separate background task queue or resumable execution lifecycle.
+
+## Evidence
+- Documented — https://lovable.dev/changelog (December 2026: native mobile builds and cloud device previews)
+- Documented — https://docs.lovable.dev/
+- Documented — https://lovable.dev/blog
+
+## Screenshot candidates
+Manual capture candidates remain the prompt-to-preview workspace and a cloud device-preview comparison. No screenshot is claimed or stored in this record.
