@@ -1,28 +1,32 @@
-# Zapier — AI by Zapier (formerly Zapier Agents)
+# Zapier — AI automation agents
 
-- **Last researched:** 2026-12-14
-- **Category:** Integration agent
-- **Agent relevance:** Highly agentic
-- **Website:** https://zapier.com
+**Research status:** Refreshed 2026-12-20  
+**Website:** https://zapier.com/agents  
+**Category:** Workflow-based AI automation
 
-## Current product framing
-Zapier’s public migration material positions the former standalone Zapier Agents experience as **AI by Zapier** in the Zap editor. Agentic reasoning is therefore framed as a step inside explicit workflow triggers, filters, paths, and run history rather than as an entirely separate agent surface.
+## Agent relevance
+**Moderately agentic.** Zapier’s AI assistance can translate a natural-language instruction into a multi-step Zap, connect applications, test it, publish it, monitor runtime behavior, and propose or apply repairs within a persistent automation product.
 
-## Agent UX observations
-- **Interaction model:** Mixed workflow-builder and background execution.
-- **State and recovery:** Existing documented status and activity surfaces remain the strongest evidence for needs-action, in-progress, failed, cancelled, and completed states.
-- **Control:** The workflow remains the outer deterministic control boundary; existing approval instructions and connected-app authority controls remain relevant.
-- **Long-running work:** Moderate; durable run history and triggers are documented. Explicit pause/resume beyond approval waits is not verified.
+## Interaction and lifecycle
+- **Model:** Mixed conversational and workflow-canvas interaction.
+- **Observed lifecycle:** describe goal → inspect/build workflow → test → review/enable → execute as a persistent automation → monitor failures → repair or request attention.
+- **Human control:** users can review automation output and have approval settings/caps for agent use; existing task-state UI distinguishes a run that needs action from completed or failed work.
 
-## Deduplicated pattern mapping
-No new semantic Feature or Pattern record was created. The migration evidence reinforces existing **Inspectable execution trace** and **Authority separated from agent autonomy** patterns.
+## Materially refreshed evidence
+Zapier’s December 2026 product updates describe AI-created, tested, and deployed Zaps from plain-language instructions, with ongoing monitoring and automatic error fixing. This reinforces—rather than creates—existing landscape patterns: **Durable async task control plane**, **Inspectable execution trace**, **Side-effect-aware approval gate**, and **Authority separated from agent autonomy**.
 
-## Sources checked
-- https://zapier.com/blog/zapier-agents-is-now-ai-by-zapier/
-- https://help.zapier.com/hc/en-us/articles/36818600959501-Understand-your-agent-s-statuses
-- https://help.zapier.com/hc/en-us/articles/33336184962573-Review-your-agent-s-activity
+## State, trust, and recovery
+- Persistent Zaps move agent work from a one-off answer to a durable execution surface.
+- Run-state labels and run history provide a route to inspect work that is blocked or requires user action.
+- Testing, deployment, monitoring, and repair make execution observable across time; exact autonomous-repair authority and approval boundaries should still be verified per account configuration.
 
-## Screenshot candidate
-**AI-by-Zapier step within a Zap** — show the agent step in its surrounding trigger/filter/path and corresponding run activity. Manual-capture candidate only; no screenshot is claimed.
+## Long-running work
+**Moderate.** Persistent automations execute beyond the initial interaction. Existing evidence supports task/run state, activity history, needs-action states, and recovery. The newly checked update confirms continued investment in build-to-deploy-to-monitor behavior.
 
-Screenshot metadata folder: `AI Agents UX Landscape/Zapier/screenshots/`.
+## Evidence
+- Documented — https://zapier.com/blog/whats-new/ (December 2026: AI-created, tested, and deployed Zaps; monitoring and error fixing)
+- Documented — https://help.zapier.com/hc/en-us/articles/29134280990989-How-to-use-Zapier-Agents
+- Documented — https://help.zapier.com/hc/en-us/articles/22452593186957-Use-AI-to-build-your-Zap
+
+## Screenshot candidates
+Manual capture candidates remain the agent-to-Zap build conversation, run history with state taxonomy, and a review/approval configuration. No screenshot is claimed or stored in this record.
