@@ -1,28 +1,32 @@
-# Gumloop
+# Gumloop — no-code agent and workflow builder
 
-- **Website:** https://www.gumloop.com
-- **Category:** No-code AI automation and agent builder
-- **Agent relevance:** Highly agentic — agents and subagents can choose tools within configured authority and budget limits.
-- **Interaction model:** Workflow-based / workspace-based.
-- **Long-running work:** Moderate to extensive: run logs, non-blocking subagents, pauses for approval or budget, resumption, and unattended-work escalation.
+**Research status:** Refreshed 2026-12-20  
+**Website:** https://www.gumloop.com/  
+**Category:** No-code agent/workflow builder
 
-## UX observations
+## Agent relevance
+**Highly agentic.** Gumloop lets builders compose tool-using AI work and delegate sub-work. Its product surface includes execution logs, permissions, approval controls, limits, and recovery-oriented run handling.
 
-- The run log exposes agent activity and tool execution rather than only a final answer.
-- Users can configure tool permissions and require approval for actions; budget limits can pause work.
-- Context compaction and non-blocking subagents address longer task execution.
-- When users are not watching a task, Gumloop can route the agent’s questions to Slack or Microsoft Teams; pending questions and approvals are surfaced in a dedicated inbox above the composer. This makes the next required human action visible without requiring continuous run-log monitoring.
+## Interaction and lifecycle
+- **Model:** Workflow-based, with agentic nodes and non-blocking subagents.
+- **Observed lifecycle:** configure flow and tool authority → execute → inspect node/run log → intervene through queue/steer or an approval/limit pause → resume or compare run results.
+- **Human control:** tool permissions are scoped; budgets can pause work; configured human input can be queued or used to steer an ongoing run.
 
-## Reusable pattern mapping
+## Materially refreshed evidence
+December 2026 updates describe configurable human-input behavior for agentic runs: users may queue input, steer a run, or let the agent decide how to handle it. The same release cycle added alerts for stopped triggers. These updates reinforce existing landscape records: **Scoped tool authority**, **Side-effect-aware approval gate**, **Budget-triggered pause**, **Inspectable execution trace**, **Durable async task control plane**, and **Steer-or-queue intervention**. No duplicate feature or pattern was created.
 
-- **Scoped tool authority**; **side-effect-aware approval gate**; **budget-triggered pause**; **inspectable execution trace**; **durable async task control plane**.
+## State, trust, and recovery
+- Node-level logs make current and prior execution inspectable.
+- Stopped-trigger alerts surface unattended-work failure outside the builder, providing a route back to diagnose and recover.
+- Configurable message handling makes interruption policy explicit rather than leaving agent response timing implicit.
+
+## Long-running work
+**Extensive.** Persistent flows, non-blocking subagents, logs, run-level recovery, budget pauses, and trigger alerts constitute a durable control plane for unattended work.
 
 ## Evidence
-
-- https://docs.gumloop.com
-- https://www.gumloop.com/changelog
+- Documented — https://www.gumloop.com/changelog (December 2026: agent message policy and stopped-trigger alerts)
+- Documented — https://docs.gumloop.com/
+- Documented — https://www.gumloop.com/blog
 
 ## Screenshot candidates
-
-Manual capture metadata target: `AI Agents UX Landscape/Gumloop/screenshots/index.md`.
-- **Agent run log, pending question, and approval request** — show current tool, a task waiting for human input, and configured authority.
+Manual capture candidates remain the node-level Run Log, tool-permission controls, an approval/budget pause, agent input policy controls, and a stopped-trigger alert. No screenshot is claimed or stored in this record.
