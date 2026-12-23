@@ -1,39 +1,37 @@
-# Windmill
+# Windmill — AI Sessions / AI Agents
 
 ## Product
 - **Website:** https://www.windmill.dev
-- **Category:** Open-source developer workflow platform with AI sessions
-- **Primary use case:** Build, run, and operate developer workflows; AI sessions can plan and apply workspace changes through session tools.
-- **Agent relevance:** Moderately agentic — AI sessions combine planning and tool-mediated workspace changes.
-- **Interaction model:** Workspace-based; mixed code and visual workflows.
+- **Category:** Open-source, self-hostable developer workflow platform
+- **Primary use case:** Build scripts, flows, apps, and agent-assisted workspace changes under review and deployment controls.
+- **Agent relevance:** **Highly agentic.** AI Sessions can inspect workspace context, use tools and MCP servers, edit/test/deploy artifacts, and run parallel sessions.
+- **Interaction model:** Workspace-based and task-based.
 
-## Interaction and lifecycle
-Verified lifecycle: define workspace context → review a proposed plan → execute tools or workflows → inspect logs, traces, or artifacts → diagnose/retry durable jobs. Approval forms can suspend a flow for human input.
+## Observed agent UX
+- A session is bound to a workspace or optional fork, with live preview, artifact drafts, a unified diff, and deployment review.
+- Modes make autonomy explicit: **Use** is read/run only; **Plan** blocks writes and hands over a plan for approval; **Use & build** can edit, test, and deploy. Tool autonomy is separately set to ask permission or automatic approval.
+- Context is visible and editable in assistant settings: tools, skills, MCP servers, instructions, and linked files/folders. Inaccessible files show why.
+- Sessions are listed with draft/unread cues, can run in parallel, and retain a reviewable artifact/deployment history.
 
-## Agent UX observations
-- **Plan review before execution:** AI Session Plan mode allows review and revision of an implementation plan before execution.
-- **Inspectable execution trace:** approval forms, job logs, and tool-call traces make execution inspectable after the fact.
-- **Durable asynchronous operations:** detached jobs, job history, retries, and resumable execution support work beyond a single synchronous interaction.
-- **Context management:** AI Sessions documentation describes manual and automatic context compaction; this preserves important session facts while reducing context use.
+## Lifecycle evidenced
+Select workspace/fork and context → choose autonomy mode → investigate/plan → approve → draft/edit/test → inspect preview/diff → deploy or continue.
 
 ## Long-running work
-**Extensive platform support.** Durable jobs have logs, retry, and resumption support. A general end-user pause/resume control for a live AI session was not verified.
+**Extensive.** Sessions persist, parallel sessions can be revisited, and the platform supports background jobs and workflow runs. A general user-facing pause/resume button for every live session was not verified.
 
-## Refresh check — 2026-12-17
-Reviewed the official changelog, AI/AI Sessions documentation, and current official documentation search. No materially new, distinct end-user agent-control pattern was verified; the public record continues to support plan review, approval interruption, execution traces, durable jobs, and context compaction.
+## Refresh check — 2026-12-23
+Checked the official changelog, AI Sessions documentation, and current official documentation search. The newer material materially clarifies plan approval, context visibility, workspace/fork isolation, and policy-controlled tool autonomy.
 
 ## Evidence
-- https://www.windmill.dev/docs/ai
-- https://www.windmill.dev/docs/core_concepts/ai_sessions
-- https://www.windmill.dev/docs/flows/flow_approval
-- https://www.windmill.dev/docs/core_concepts/jobs
 - https://www.windmill.dev/changelog
+- https://www.windmill.dev/docs/core_concepts/ai_sessions
+- https://www.windmill.dev/docs/core_concepts/ai_generation
+- https://www.windmill.dev/docs/core_concepts/mcp
 
 ## Screenshot candidates
-Manual-capture metadata target: `AI Agents UX Landscape/Windmill/screenshots/index.md`.
-1. **AI Session plan and artifact diff** — reviewable proposed work, tool activity, and changed artifact.
-2. **Approval state in a flow** — human input required before continuation.
-3. **Detached job history** — durable execution, retry, and diagnostic trace.
+1. **Plan approval card** — plan preview with Approve and implement / Keep planning.
+2. **Assistant settings** — tools, skills, MCP connections, instructions, and linked context.
+3. **AI Session diff and deploy** — draft changes alongside live preview.
 
 ## Verification boundary
-The reviewed sources do not establish an editable in-flight plan or a general end-user pause/resume control for a live AI session.
+The documentation does not establish an editable in-flight plan after approval or a universal pause/resume control for a running session.
