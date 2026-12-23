@@ -1,39 +1,37 @@
-# Tines — AI Agent
+# Tines — AI Agent / Tines 3B
 
 ## Product
 - **Website:** https://www.tines.com/product/ai
 - **Category:** Workflow automation and security operations
 - **Primary use case:** Run tool-using AI agents inside controllable operational and security workflows.
-- **Agent relevance:** Highly agentic — task mode supports goal-bounded tool selection, with durable Story controls for routing and recovery.
+- **Agent relevance:** **Highly agentic.** Task Mode supports a self-directed tool-use loop; Tines 3B adds personal-agent and browser/chat surfaces around workflow execution.
 - **Interaction model:** Mixed workflow-based and conversational.
 
-## Interaction and lifecycle
-Builders set instructions, available tools, model, output schema, and routing; people can use a Page or Slack chat. Verified lifecycle: define goal/guardrails → pass workflow data/files → select tools → invoke Story/template/custom/built-in/MCP tool → emit conversation and usage metadata → route output or recover through the workflow.
+## Observed agent UX
+- The AI Agent action supports Task Mode for autonomous tool use and Chat Mode for user-facing conversations, with explicit goal completion.
+- Tines 3B releases add a built-in browser, personal-agent interaction from the builder context, cross-conversation context retrieval, AI cost monitoring by member and agent step, and expanded failed-tool-call details.
+- Recent 3B releases show separate agent-run Input and Output views, HTTP-request visibility, activity preview, and approval-constrained publishing of drafts created by agents or MCP clients.
+- Existing workflow-level controls remain the main recovery and governance surface; token thresholds can notify or stop further AI work.
 
-## Agent UX observations
-- **Inspectable execution trace:** event payloads can include conversation steps, model, token use, duration, credit use, and remaining-credit metadata.
-- **Budget circuit breaker:** action-level usage thresholds can notify recipients or disable further work.
-- **Authority separated from autonomy:** owners govern AI, individual features, web search, and models available to builders.
-- **Failure branch with safe retry semantics:** timeouts/retries plus idempotent MCP record writes support controlled recovery. Scheduled-action health and OAuth-expiry notifications surface operational dependencies.
+## Lifecycle evidenced
+Define instructions/tools/limits → provide workflow data or chat context → autonomous tool loop → inspect input/output and tool activity → handle errors/approval → route output or recover in workflow.
 
 ## Long-running work
-**Moderate.** The durable Story runtime surrounds agent loops with timeouts, retries, and scheduled-action monitoring. Agent-specific pause/resume was not verified.
+**Moderate.** Durable Story workflows, run monitoring, and scheduled-action health are documented. An agent-specific universal pause/resume control was not verified.
 
-## Refresh check — 2026-12-17
-Reviewed official what’s-new/release material, AI Agent and administration documentation, and a current official-announcement search. No materially new, distinct public UX pattern was verified; the evidence remains strongest for transparent usage metadata, authority controls, and workflow-level recovery.
+## Refresh check — 2026-12-23
+Checked official What’s New, AI Agent docs, and current official announcements. Materially new evidence is Tines 3B’s browser/personal-agent experience and more explicit run input/output and failed-tool visibility. No duplicate feature or pattern was created.
 
 ## Evidence
+- https://www.tines.com/stories/whats-new/
 - https://www.tines.com/stories/docs/actions/types/ai-agent/
-- https://www.tines.com/stories/docs/admin/ai/
-- https://www.tines.com/stories/whats-new/scheduled-action-health-updates/
-- https://www.tines.com/stories/whats-new/notify-on-oauth-connection-expiration/
-- https://www.tines.com/stories/whats-new/create-update-and-delete-records-via-the-tines-mcp/
+- https://docs.3b.tines.com/en/articles/18335918-release-notes
+- https://community.tines.com/t/the-weekly-scoop-december-16-2026/817
 
 ## Screenshot candidates
-Manual-capture metadata target: `AI Agents UX Landscape/Tines/screenshots/index.md`.
-1. **AI action event payload** — conversation/tool steps and cost/duration metadata.
-2. **Scheduled-action health dashboard** — failed-only filter, next run, and refresh state.
-3. **Action-level usage threshold** — budget notification or disable guardrail.
+1. **AI agent run input/output** — separated input and output with HTTP activity.
+2. **Personal agent in builder** — contextual agent chat and workflow actions.
+3. **Failed tool-call expansion** — error detail available from collapsed tool activity.
 
 ## Verification boundary
-A pre-tool-call human-approval interaction and persistent end-user memory were not verified.
+The sources do not verify pre-tool-call approval on every action or durable end-user memory across all agent experiences.
