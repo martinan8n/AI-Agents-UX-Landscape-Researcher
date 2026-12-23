@@ -1,31 +1,37 @@
-# Cursor — Agent and Cloud Agents
+# Cursor — Agent / Cloud Agents
 
 ## Product
 - **Website:** https://cursor.com
 - **Category:** Agentic coding environment
-- **Primary use case:** Plan, implement, test, and deliver software changes locally or in remote cloud environments.
-- **Agent relevance:** Highly agentic — agents plan and modify code, use development tools, and perform cloud work that returns for review.
-- **Last researched:** 2026-12-18
+- **Primary use case:** Plan, implement, test, and return software changes from local or cloud execution.
+- **Agent relevance:** **Highly agentic.** Cloud Agents execute multi-step coding work, use development tools, report progress, and return reviewable changes.
+- **Interaction model:** Mixed editor, task-based, background-asynchronous, and collaborative.
 
-## Interaction model and lifecycle
-Users delegate a coding goal from the editor or Cloud Agent surface, supply repository context and constraints, observe progress, review resulting changes, and then apply, iterate, or reject them. Cloud execution separates lengthy work from foreground editor use.
+## Observed agent UX
+- Cloud Agents now support multiplayer collaboration across shared channels and work systems: teammates can add context or steer a running agent in-thread.
+- The agent acknowledges work immediately and posts live status updates while it runs.
+- Shared-surface Cloud Agents run under team-owned service accounts while using each participant’s authorization, attribution, and billing; personal credentials/resources are not exposed by default.
+- Existing reviewable diff/PR-style handoff remains the control point between generated work and incorporation.
 
-## Agent UX observations
-- **Cloud-agent progress and result review:** Background coding work remains a persistent, inspectable task rather than an opaque wait.
-- **Reviewable change artifact:** Diff/PR-style review preserves a human decision point between generated work and incorporation.
-- **Authority separated from agent autonomy:** Recent release material documents shared steering and team service-account support, distinguishing collaboration/agent authority from the single user who prompts it.
-- **Live correction surface:** December editor updates document live task steering, enabling users to redirect an active coding task without discarding the task context.
+## Lifecycle evidenced
+Delegate goal with repository context → run remotely → communicate live status → accept teammate context/steering → deliver reviewable change → merge, iterate, or reject.
 
 ## Long-running work
-**Moderate.** Cloud Agents retain task progress and return work for review; the sources checked do not establish a universal pause/resume guarantee.
+**Moderate.** Cloud work persists as a reviewable task and can be steered through shared surfaces. Universal pause/resume behavior was not verified.
 
-## Evidence checked (2026-12-18)
+## Refresh check — 2026-12-23
+Checked the official changelog, Cloud Agents documentation, and current official search. Materially new evidence is team-owned execution identity plus permission-aware multiplayer steering and live progress. This reinforces existing authority-separation, durable-task, and inspectable-trace patterns without creating duplicates.
+
+## Evidence
 - https://cursor.com/changelog
-- https://docs.cursor.com/cloud-agents
+- https://docs.cursor.com/en/background-agent/web-and-mobile
 - https://cursor.com/changelog/agent-steering
 - https://cursor.com/changelog/agent-team-service-accounts
 
 ## Screenshot candidates
-1. **Cloud Agent task** — task state, workstream status, and a reviewable change set.
-2. **Live steering** — active task context plus a user instruction that redirects execution.
-3. **Diff/PR review** — generated change artifact before incorporation.
+1. **Shared-channel Cloud Agent** — live status and a teammate steering message.
+2. **Team-owned service-account indicator** — agent identity/authorization boundary.
+3. **Reviewable change set** — diff or PR handoff before merge.
+
+## Verification boundary
+The reviewed sources do not establish a universal pause/resume guarantee for all Cloud Agent runs.
