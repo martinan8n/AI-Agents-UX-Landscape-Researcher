@@ -3,36 +3,35 @@
 ## Product
 - **Website:** https://www.stack-ai.com
 - **Category:** Enterprise AI workflow and agent platform
-- **Primary use case:** Build AI workflows and agent teams connected to enterprise knowledge and systems.
-- **Agent relevance:** Moderately agentic — workflows can include agent/tool execution and orchestrated specialist agents.
-- **Interaction model:** Workflow-based.
+- **Primary use case:** Build agents and workflows connected to enterprise knowledge, tools, and browser tasks.
+- **Agent relevance:** **Highly agentic.** Agents can use tools, spawn parallel sub-agents, work in browser environments, and run under organizational service accounts.
+- **Interaction model:** Workflow-based and workspace-based, with conversational browser-agent execution.
 
-## Interaction and lifecycle
-Builders configure workflow context and tools; a flow may stop at a Slack approval request before continuation. Multi-Agent Teams assign orchestrated tasks to specialist agents with scoped instructions, knowledge, and tools. Verified lifecycle: configure → provide connected context → execute agents/tools → wait for approval when configured → continue or stop → inspect debug/error context.
+## Observed agent UX
+- Parallel sub-agents are surfaced as live cards and can be enabled or disabled per agent.
+- Browser agents can use saved profiles and explicitly request human help for confirmation, 2FA, or judgment calls rather than silently failing.
+- Version history now provides a timeline, a change preview between versions, and one-click restore. Ask AI preserves an undo point before applying draft edits.
+- Run and analytics filters support investigation by user, run type, feedback, and version.
 
-## Agent UX observations
-- **Side-effect-aware approval:** Slack can collect explicit approval before a workflow proceeds.
-- **Node-level error explanation:** debugging documentation attaches errors to the originating workflow node.
-- **Role-scoped delegation:** a coordinator can delegate work to scoped specialists; parallel task execution is documented.
-- **Confirmed draft revision publishing:** the shared draft engine exposes conflicts/save failures, and publishing uses the specific revision the user confirmed.
+## Lifecycle evidenced
+Configure context/tools → plan or delegate → execute in browser/workflow → expose sub-agent or run state → request help if blocked → inspect versioned result → restore or iterate.
 
 ## Long-running work
-**Limited to moderate.** Parallel delegation is documented, but persistent end-user task progress, mid-run intervention, checkpoints, and recovery for an in-flight multi-agent task were not verified.
+**Moderate.** Parallel sub-agent and browser work are documented; a complete general pause/resume model for all end-user tasks was not verified.
 
-## Refresh check — 2026-12-17
-Reviewed current official changelog, debugger documentation, and official announcement search. No material new agent-experience evidence was verified beyond the existing approval, debugging, delegation, and confirmed-draft record.
+## Refresh check — 2026-12-23
+Checked the official changelog, December update, browser-use announcement, and current official search. New evidence strengthens existing patterns for inspectable execution, human takeover at blocked browser steps, and versioned recovery; no duplicate record was created.
 
 ## Evidence
-- https://www.stack-ai.com/integrations/slack-human-in-the-loop
-- https://docs.stack-ai.com/knowledge-base/advanced/debugging-workflows
-- https://web.dev.stack-ai.com/blog/introducing-multi-agent-teams-turn-one-ai-agent-into-a-team-of-specialists
-- https://web.dev.stack-ai.com/changelog/mid-october-product-update
+- https://web.dev.stack-ai.com/changelog
+- https://web.dev.stack-ai.com/changelog/december-product-update
+- https://web.dev.stack-ai.com/changelog/november-product-update
+- https://web.dev.stack-ai.com/blog/stackai-browser-use-ai-agents-that-work-on-any-website-no-integration-required
 
 ## Screenshot candidates
-Manual-capture metadata target: `AI Agents UX Landscape/Stack AI/screenshots/index.md`.
-1. **Slack approval plus waiting workflow** — decision request tied to paused execution.
-2. **Debugger failed node** — error context at the originating node.
-3. **Multi-Agent Team setup** — coordinator and specialist scope configuration.
+1. **Live sub-agent cards** — parallel workers and their statuses.
+2. **Browser help request** — a paused 2FA/confirmation step with human intervention.
+3. **Version history preview** — version timeline, delta preview, and restore action.
 
 ## Verification boundary
-Persistent memory, editable task plans, and an explicit long-running-task control surface were not verified.
+Persistent user-editable task plans and a platform-wide durable pause/resume control were not verified.
