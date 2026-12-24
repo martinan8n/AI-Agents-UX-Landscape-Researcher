@@ -3,33 +3,36 @@
 ## Product
 - **Website:** https://www.notion.com/help/custom-agents
 - **Category:** Workspace automation agent
-- **Primary use case:** Run scheduled- and event-triggered work with explicitly scoped Notion and connector access.
-- **Agent relevance:** Highly agentic — published agents act from workspace or Slack triggers and may delegate work to authorized agents.
-- **Last researched:** 2026-12-18
+- **Primary use case:** Run scheduled and event-triggered work with explicitly scoped Notion and connected-app access.
+- **Agent relevance:** Highly agentic — published agents run autonomously from workspace or Slack triggers and may delegate to authorized agents.
+- **Last researched:** 2026-12-24
 
 ## Interaction model and lifecycle
-**Workspace-based and background-asynchronous.** Builders configure authority, context, tools, triggers, and sharing. Users start work from Chat or trigger it by schedule/event; they inspect Activity and errors, then edit/rerun or restore configuration. Verified lifecycle: configure authority/context → publish → trigger → inspect action/activity/error log → edit/rerun or restore.
+**Workspace-based and background-asynchronous.** Builders configure authority, context, tools, triggers, model, and sharing; users start work in Chat or through a trigger; they inspect Activity and failures, then edit/rerun or restore configuration.
 
 ## Agent UX observations
-- **Authority separated from agent autonomy:** Per-agent resource access, external-app access, web toggle, Slack-channel scope, and sharing roles constrain what execution can reach.
-- **Inspectable execution trace:** Activity records triggers, actions, and errors. Failed runs provide step-by-step thoughts/actions and error inspection.
-- **Scoped delegation:** Builders authorize recipient agents and define handoff/return instructions.
-- **Cost-visible operations:** Activity/Insights communicate per-run credit use and model/quality/credit trade-offs.
-- **Model-governed autonomy:** December release material adds workspace-level model-selection controls, strengthening the administrative layer that bounds agent behavior.
+- **Visible configuration before publish:** AI-assisted setup produces draft instructions, triggers, and access that the builder reviews and iterates before publishing.
+- **Authority separated from autonomy:** Access to Notion resources, external apps, web, Slack channels, sharing roles, and models constrains where an agent can act.
+- **Inspectable execution:** Activity shows triggers, step-level thought/action records, and errors for failed runs.
+- **Cost boundary:** A workspace can set a spending cap for an individual Custom Agent; when credits are unavailable, agent runs pause until capacity is restored or reset.
+- **Recoverable configuration:** Version history supports review and restoration of prior agent configurations.
 
 ## Long-running work
-**Moderate.** Schedules and events create retained background work with activity history. General in-flight pause/resume was not verified.
+**Moderate.** Schedules and workspace events create retained background work with Activity history. A general end-user pause/resume control for a live run was not verified.
 
-## Evidence checked (2026-12-18)
+## Refresh result
+The current help documentation confirms per-agent spending caps and an explicit pause condition when credits are unavailable. This strengthens the recorded budget-bound autonomy model; it does not establish a new general live-run control.
+
+## Public evidence checked (2026-12-24)
 - https://www.notion.com/help/custom-agents
-- https://www.notion.com/help/custom-agents-sharing-and-permissions
-- https://www.notion.com/help/buy-and-track-notion-credits-for-custom-agents
-- https://www.notion.com/releases/2026-12-16
+- https://www.notion.com/help/how-ai-credits-work-for-custom-agents
+- https://www.notion.com/help/best-practices-for-creating-and-optimizing-a-custom-agent
+- https://www.notion.com/en-gb/releases/2026-12-16
 
 ## Screenshot candidates
-1. **Activity failure inspection** — trigger, actions, thoughts, and error trace.
-2. **Tools and access configuration** — scoped Notion resources, apps, web, channels, and delegation recipients.
-3. **Model-selection governance** — workspace-level model controls for agent operations.
+1. **Agent draft before Publish** — instructions, triggers, access, and model to review.
+2. **Activity failure inspection** — trigger, actions/thoughts, and error.
+3. **Credit/spending cap control** — agent-level limit and resulting paused state.
 
 ## Verification boundary
-The reviewed sources do not establish a general end-user pause/resume control for a live run.
+The sources do not establish a universal end-user pause/resume control for a live Custom Agent run.
