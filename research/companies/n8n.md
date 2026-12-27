@@ -1,22 +1,31 @@
 # n8n — AI Agent and Agent Builder
 
-- **Last researched:** 2026-12-14
-- **Category:** Workflow automation / agent builder
-- **Agent relevance:** Highly agentic
-- **Website:** https://n8n.io
+**Research status:** Light refresh completed 2026-12-27  
+**Website:** https://n8n.io  
+**Category:** Workflow automation / agent builder
 
-## Light refresh
-Reviewed n8n’s public documentation, release/announcement surfaces, and current AI Agent documentation. The agent experience remains grounded in explicitly composed workflows: builders choose models, tools, memory, and triggers, then inspect executions through workflow run data. No material, independently documented new UX behaviour required a new landscape Feature or Pattern record in this pass.
+## Agent UX observations
+n8n’s agent experience is grounded in explicitly composed workflows: builders choose models, tools, memory, and triggers, then inspect execution data through workflow runs. The evidence reviewed did not establish a separate long-running-agent task-control surface or resumable agent checkpoints.
 
-## Long-running / async UX
-Existing workflow execution history remains the primary durable activity surface. New explicit pausing, resumable agent checkpoints, or separate long-running-agent control UX was not verified here.
+- **Agent relevance:** Highly agentic.
+- **Interaction model:** Workflow-based and workspace-based.
+- **Long-running work:** Limited to Moderate; execution history is the durable activity surface.
 
-## Sources checked
+## Reusable pattern mapping
+| Pattern | Frequency | Evidence in product |
+|---|---:|---|
+| Inspectable execution trace | 25 | Workflow execution data supports run-output review. |
+| Authority separated from agent autonomy | 16 | Builder explicitly composes model/tool/memory scope. |
+
+## Refresh outcome
+Checked the official AI-agent documentation, release/changelog surface, and public announcements on 2026-12-27. No material new, independently documented UX behaviour warranted a Feature or Pattern record.
+
+## Evidence
 - https://docs.n8n.io/advanced-ai/intro-tutorial/
 - https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.agent/
 - https://n8n.io/changelog/
 
 ## Screenshot candidate
-**AI Agent node with model, tools, and memory connections plus execution data** — show the configured scope and observable run outputs. Manual-capture candidate only.
+**AI Agent node with tools, memory, and execution data** — configured scope paired with observable run output. Manual capture only.
 
-Screenshot metadata folder: `AI Agents UX Landscape/n8n/screenshots/`.
+Screenshot metadata location: `AI Agents UX Landscape/n8n/screenshots/`.
