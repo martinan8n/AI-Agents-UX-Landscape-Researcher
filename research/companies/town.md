@@ -1,28 +1,31 @@
-# Town
+# Town — personal AI assistant
 
-- **Website:** https://www.town.com
-- **Category:** Personal AI assistant
-- **Agent relevance:** Highly agentic — a persistent assistant can perform multi-step tasks against connected personal services.
+**Research status:** Light refresh completed 2026-12-27  
+**Website:** https://www.town.com  
+**Category:** Personal AI assistant
+
+## Agent UX observations
+Town is presented as a persistent assistant that performs multi-step tasks against connected personal services. Existing landscape evidence supports task continuity, routine-step caching, editable artifacts, tool-level approval, read-only override, and action history.
+
+- **Agent relevance:** Highly agentic.
 - **Interaction model:** Conversational, task-based, and background-asynchronous.
-- **Long-running work:** Extensive: durable task state, routine-step caching, artifact editing, and resume-oriented controls.
-
-## UX observations
-
-- Town maintains context over tasks and supports asynchronous work that can be revisited.
-- Tasks can preserve progress between steps; artifact editing lets a user inspect and alter an intermediate result.
-- Tool-level approval and read-only override concepts provide bounded delegated authority, complemented by action history.
-- Official updates and documentation were checked on 2026-12-15; no materially new, separately verifiable interaction pattern was found beyond the existing durable-task and per-tool-control behavior.
+- **Long-running work:** Extensive. Durable task state and routine continuity support revisiting work.
 
 ## Reusable pattern mapping
+| Pattern | Frequency | Evidence in product |
+|---|---:|---|
+| Durable async task control plane | 28 | Context-preserving task continuity. |
+| Artifact-first review and edit | — | Users can inspect and alter an intermediate artifact. |
+| Authority separated from agent autonomy | 16 | Tool-level approval and read-only override bound delegated authority. |
 
-- **Durable async task control plane**; **context-preserving task continuity**; **artifact-first review and edit**; **scoped tool authority**; **action history for delegated work**.
+## Refresh outcome
+Checked the official product/updates material and public announcement search on 2026-12-27. No materially new, separately verifiable interaction pattern was found; no Feature or Pattern record was created.
 
 ## Evidence
-
 - https://www.town.com
 - https://www.town.com/updates
 
-## Screenshot candidates
+## Screenshot candidate
+**Paused task with editable artifact and tool permissions** — work state, review surface, and authority setting. Manual capture only.
 
-Manual capture metadata target: `AI Agents UX Landscape/Town/screenshots/index.md`.
-- **Paused task with editable artifact and tool permissions** — show work state, review surface, and authority setting.
+Screenshot metadata location: `AI Agents UX Landscape/Town/screenshots/`.
