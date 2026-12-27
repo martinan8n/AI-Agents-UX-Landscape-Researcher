@@ -1,32 +1,31 @@
 # Cognition — Devin
 
-## Research status
-- **Last researched:** 2026-12-06
-- **Scope:** light refresh of the canonical Company record.
-- **Evidence status:** public product documentation and announcement search checked; no material, newly verifiable interaction-model change was recorded in this pass.
+**Research status:** Light refresh completed 2026-12-27  
+**Website:** https://www.cognition.ai/  
+**Category:** AI software-engineering agent
 
-## Product
-- **Company:** Cognition
-- **Product:** Devin
-- **Category:** AI software engineering agent
-- **Agent relevance:** Highly agentic — the product is presented as an autonomous software-engineering agent rather than an assistive completion feature.
-- **Primary use case:** Delegated software-engineering work.
+## Agent UX observations
+Devin is presented as a goal-driven engineering agent whose work can outlast a single inline exchange. The landscape continues to treat task/workspace progress and human review as the relevant interaction surfaces; detailed current UI behaviour was not newly verified in this pass.
 
-## Interaction and lifecycle
-Public documentation describes a goal-driven engineering-agent workflow. The existing landscape record remains the source of the detailed lifecycle and pattern analysis; this refresh found no new public evidence warranting a semantic change.
+- **Agent relevance:** Highly agentic.
+- **Interaction model:** Task-based, workspace-based, and background-asynchronous.
+- **Long-running work:** Extensive, based on persistent engineering-task execution.
 
-## Long-running work
-Existing evidence continues to support treating Devin as a long-running task experience, with work intended to persist beyond a single inline response. No newly verified change was added in this pass.
+## Reusable pattern mapping
+| Pattern | Frequency | Evidence in product |
+|---|---:|---|
+| Durable async task control plane | 28 | Persistent task workspace for delegated work. |
+| Inspectable execution trace | 25 | Existing landscape evidence covers task-progress inspection. |
+| Human takeover | — | Existing landscape evidence covers intervention/review boundaries. |
 
-## Patterns
-No new pattern record was created. Existing landscape terminology covers the observed interaction concerns, including inspectable execution trace, durable async task control plane, and human takeover.
+## Refresh outcome
+Checked official documentation and public company material on 2026-12-27. No material, newly verifiable interaction-model change was found. No Feature or Pattern record was created.
 
-## Evidence checked
+## Evidence
 - https://docs.devin.ai/
 - https://www.cognition.ai/
 
-## Screenshot candidates
-- **Devin task workspace** — execution/progress context for a long-running engineering task. Manual capture only; no screenshot is claimed in this repository.
+## Screenshot candidate
+**Devin task workspace** — execution/progress context for a long-running engineering task. Manual capture only; no screenshot is claimed or stored.
 
-## GitHub screenshot metadata location
-`AI Agents UX Landscape/Cognition/screenshots/` (manual-capture candidates only).
+Screenshot metadata location: `AI Agents UX Landscape/Cognition/screenshots/`.
