@@ -5,22 +5,26 @@
 - **Category:** Frontier-model features plus enterprise agent build, deployment, and governance platform
 - **Agent relevance:** Highly agentic — supports agent building, tool use, deployment, and enterprise operations.
 - **Interaction model:** Mixed conversational, workspace, and developer-platform model.
-- **Long-running work:** Moderate to extensive depending on deployed agent/runtime.
+- **Long-running work:** Moderate to extensive depending on the deployed agent/runtime.
 
-## Refresh — 2026-12-16
+## Refresh — 2026-12-29
 
-Google Cloud documentation, product updates, and announcement surfaces were checked. No material, publicly verifiable interaction change was found that adds a distinct feature or reusable UX pattern beyond the existing landscape coverage for deployment, governance, and execution observability.
+Google Cloud public release-note, Agent Framework, and developer-announcement surfaces were checked.
+
+- The Agent Framework overview documents serverless deployment, execution durations of up to seven days, configurable tool use (including Search and Code Interpreter), and OpenTelemetry-based monitoring that can include token and cost data.
+- The same architecture frames a governed platform control plane around registering, authenticating, orchestrating, and monitoring agents.
+- This is documented infrastructure evidence for durable, governed execution. It does **not** verify an equivalent consumer-facing task monitor, nor pause/resume or recovery interactions in Gemini.
 
 ## Existing UX focus
 
 - Agent build/deploy controls and cloud operations remain the relevant governance lens.
-- The refresh did not verify a new public UX mechanism for pause/resume, checkpoints, review gates, or cost intervention.
+- Treat API/runtime execution states as developer infrastructure, not proof of a consumer-product asynchronous task experience.
 
 ## Sources checked
 
-- https://cloud.google.com/vertex-ai
-- https://cloud.google.com/release-notes
-- https://developers.googleblog.com
+- https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+- https://cloud.google.com/agent-framework/overview
+- https://developers.googleblog.com/
 
 ## Screenshot candidates
 
