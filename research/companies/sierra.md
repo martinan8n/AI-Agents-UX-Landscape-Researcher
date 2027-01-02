@@ -1,25 +1,35 @@
-# Sierra — Sierra Agent OS
+# Sierra — customer-service agents
 
-- **Website:** https://sierra.ai
+## Product
+- **Website:** https://sierra.ai/
 - **Category:** Customer-service agent platform
-- **Agent relevance:** Highly agentic
-- **Last researched:** 2026-12-25
+- **Primary use case:** Resolve customer conversations while handing off appropriately to human teams.
+- **Agent relevance:** Highly agentic — agents conduct multi-turn service work using business context under brand and operational constraints.
+- **Last researched:** 2027-01-02
 
-## Interaction and lifecycle
-Sierra frames customer-service agents as operating inside an governed service workflow, with operational oversight and escalation/handoff. Public marketing and announcement evidence discusses continuous customer interactions and Agent OS/Horizon capabilities; it does not expose enough product UI to verify a novel plan editor, live execution trace, pause/resume control, or detailed recovery flow.
+## Interaction model and lifecycle
+**Conversational, workspace-based, and mixed synchronous/asynchronous operations.** Teams configure an agent and its policies, monitor interactions, review outcomes, and handle escalations.
 
-## UX relevance
-- **Trust and handoff benchmark:** scope, oversight, outcome evaluation, and routing of situations that should leave autonomous handling remain the primary research lens.
-- **Refresh finding:** current public announcement material expands the long-horizon and operational framing of its platform, but did not verify a distinct, user-observable agent-state or supervision pattern beyond the existing governed-handoff evidence.
+## Agent UX observations
+- **Constrained autonomy:** Agent behavior is shaped by brand, policy, and business context rather than open-ended task execution.
+- **Human handoff:** Escalation is the principal recovery and control boundary when the agent cannot or should not resolve a conversation.
+- **Quality-review orientation:** Operational oversight focuses on conversation outcomes and improvement loops, not only model responses.
+- **Verification limitation:** This refresh did not establish granular live tool traces, user-editable plans, or public pause/resume controls for individual conversations.
 
-## Sources checked
-- https://sierra.ai
-- https://sierra.ai/platform
-- https://sierra.ai/blog
-- https://sierra.ai/news/sierra-launches-horizon
-- Public announcement search on 2026-12-25.
+## Long-running work
+**Limited to moderate.** Customer conversations and operational review persist over time; a public durable background task-control plane was not newly verified.
 
-## Screenshot candidate
-**Operational quality or handoff surface** — should show why a customer interaction was escalated and what a human receives. Manual capture candidate only.
+## Refresh result
+Checked Sierra's official site, public resources/news surfaces, and public search on 2027-01-02. Existing patterns for bounded autonomy, escalation, and outcome review remain the strongest verifiable observations. No new canonical Feature or Pattern was added.
 
-Screenshot metadata folder: `AI Agents UX Landscape/Sierra/screenshots/`.
+## Public evidence checked
+- https://sierra.ai/
+- https://sierra.ai/resources
+- https://sierra.ai/newsroom
+
+## Screenshot candidates
+1. **Agent configuration** — policy/brand constraints visible in setup.
+2. **Escalation handoff** — transition from agent to human service team.
+3. **Conversation-quality review** — outcome and improvement evidence.
+
+Manual capture candidates only; no screenshot is claimed or stored.
