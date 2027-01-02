@@ -1,30 +1,35 @@
 # OpenAI — ChatGPT Tasks and Work
 
-- **Website:** https://chatgpt.com
-- **Category:** Workspace and scheduled agentic assistant
-- **Agent relevance:** Highly agentic — Tasks supports scheduled execution and Work brings tasks and files into workspace context.
-- **Last researched:** 2026-12-25
+## Product
+- **Website:** https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt
+- **Category:** Conversational work assistant with scheduled background tasks
+- **Primary use case:** Turn prompts into recurring or one-off scheduled tasks, and extend work through connected tools and workspace context.
+- **Agent relevance:** Highly agentic — ChatGPT can execute scheduled task instructions asynchronously and notify the user when outcomes are ready.
+- **Last researched:** 2027-01-02
 
-## Interaction and lifecycle
-A user defines a task and either schedules it or begins workspace work. The system retains task state, executes later, and returns a result or check-in. Users can inspect, modify, or stop tasks through the product surface. A complete tool-by-tool action trace for every task is not publicly verified.
+## Interaction model and lifecycle
+**Conversational and background-asynchronous.** The user gives an instruction and timing; ChatGPT confirms/schedules it, executes later, sends a completion notification, and lets the user manage or edit tasks from settings.
 
-## UX observations
-- **Scheduled task as a durable object:** task definition is separated from later execution and completion.
-- **Parallel-worker progress roll-up:** public release material documents progress and completed-task drill-down for multi-agent work.
-- **Environment boundary made explicit:** Work syncs tasks/files across supported devices while task execution can remain bound to its originating environment unless deliberately moved to cloud/Codex.
-- **Refresh finding:** checked release notes add evidence to these existing patterns; no distinct new cross-product UX pattern was added.
+## Agent UX observations
+- **Durable scheduled-task object:** Tasks are persistent, visible in a task-management surface, and can be modified or deleted.
+- **Outcome notification:** Completion is communicated via push or email notifications when the user is offline.
+- **Bounded asynchronous execution:** Official task documentation retains eligibility, task limits, and product restrictions, clarifying the scope of autonomous behavior.
+- **Workspace context and control:** Work-oriented use retains a conversational context model; this refresh did not verify a separate public action-history or agent-identity model for work execution.
 
-## Reusable patterns
-| Pattern | Lifecycle | Evidence | Confidence |
-|---|---|---|---|
-| Durable async task control plane | Define / Schedule / Execute / Resume | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | High |
-| Parallel worker progress roll-up | Execute / Communicate progress / Review | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | High |
-| Environment boundary made explicit | Execute / Encounter unavailability / Recover | https://help.openai.com/en/articles/20093185-chatgpt-release-notes | High |
+## Long-running work
+**Moderate.** Scheduled and recurring execution is persistent and asynchronous, though the public task interface does not document granular pause/resume or live tool traces.
 
-## Sources checked
-- https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-- https://help.openai.com/en/articles/20093185-chatgpt-release-notes
-- Public announcement search on 2026-12-25.
+## Refresh result
+Checked official ChatGPT release notes, Tasks help, OpenAI product documentation, and public search on 2027-01-02. No materially new, non-duplicative pattern was verified beyond the existing durable-async task-control record.
 
-## Screenshot candidate
-**Scheduled-task detail with schedule, current state, and latest result** — makes delayed execution and return-to-task behaviour inspectable. Manual capture candidate only.
+## Public evidence checked
+- https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt
+- https://help.openai.com/en/articles/11664329-chatgpt-release-notes
+- https://openai.com/index/introducing-tasks-in-chatgpt/
+
+## Screenshot candidates
+1. **Task scheduling confirmation** — prompt, timing, and scheduled state.
+2. **Tasks management surface** — edit/delete controls and persisted task list.
+3. **Completion notification** — handoff from background work to user attention.
+
+Manual capture candidates only; no screenshot is claimed or stored.
