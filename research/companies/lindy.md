@@ -1,32 +1,35 @@
 # Lindy — AI employee platform
 
-**Research status:** Refreshed 2026-12-20  
-**Website:** https://www.lindy.ai/  
-**Category:** Agent-first work assistant
+## Product
+- **Website:** https://www.lindy.ai/
+- **Category:** Agent-first work assistant
+- **Primary use case:** Build instructed assistants that use connected services to complete multi-step work.
+- **Agent relevance:** Highly agentic — assistants can use connected tools and perform delegated, multi-step work.
+- **Last researched:** 2027-01-02
 
-## Agent relevance
-**Highly agentic.** Lindy supports instructed assistants that can use connected services and perform multi-step work. The UX exposes agent behavior through task activity, reviews for consequential actions, and operational controls.
+## Interaction model and lifecycle
+**Conversational and task-based.** Users instruct an agent, connect/select tools and context, let it execute, inspect chronological activity, and confirm consequential actions or iterate.
 
-## Interaction and lifecycle
-- **Model:** Conversational and task-based.
-- **Observed lifecycle:** instruct agent → connect/select tools and context → execute multi-step task → display chronological activity → request confirmation for consequential action or show result → iterate.
-- **Human control:** draft/confirmation mechanisms preserve review for side-effecting actions; deployment and workspace controls scope where work can occur.
-
-## Materially refreshed evidence
-December 2026 release notes add finer operational visibility and controls, including a conversational way to ask why a task cost what it cost, expanded configurable agent skills, channel-specific bot configuration, and API key management. These extend existing **Live chronological task activity**, **Draft confirmation for side-effect actions**, **Authority separated from agent autonomy**, and **Inspectable execution trace** records; they do not establish a new distinct cross-product pattern.
-
-## State, trust, and recovery
-- Activity UI offers a chronological account of task progress.
-- Asking for cost rationale gives users a diagnostic explanation path rather than only an aggregate spend number.
-- Confirmation-before-send/review behavior supports control at the side-effect boundary.
+## Agent UX observations
+- **Chronological task activity:** Task activity provides a persistent account of progress.
+- **Side-effect review:** Draft/confirmation mechanisms retain human review before consequential actions.
+- **Operational explanation:** Official update material describes asking why a task cost what it cost, reinforcing a rationale surface alongside spend information.
+- **Configurable agent boundaries:** Skills, channel configuration, and key management shape what an agent can do.
 
 ## Long-running work
-**Moderate.** Agents can conduct work through connected services over time; the refreshed sources emphasize inspectable activity and operating controls rather than a newly verified background task-control surface.
+**Moderate.** Connected-service work can continue beyond an interaction, with activity and operational controls visible; a distinct background task-control plane was not newly verified.
 
-## Evidence
-- Documented — https://www.lindy.ai/changelog (December 2026 entries)
-- Documented — https://www.lindy.ai/blog
-- Documented — https://www.lindy.ai/docs
+## Refresh result
+Checked official changelog, docs, blog, and public search on 2027-01-02. Recent material reinforces existing evidence for task activity, rationale, configuration, and confirmation before side effects. No new deduplicated Feature or Pattern was warranted.
+
+## Public evidence checked
+- https://www.lindy.ai/changelog
+- https://www.lindy.ai/docs
+- https://www.lindy.ai/blog
 
 ## Screenshot candidates
-Manual capture candidates remain a task activity timeline, a send/action confirmation state, and the cost-rationale conversation. No screenshot is claimed or stored in this record.
+1. **Task activity timeline** — chronological execution record.
+2. **Action confirmation** — draft or approval before a consequential send/action.
+3. **Cost-rationale conversation** — explanation path for task cost.
+
+Manual capture candidates only; no screenshot is claimed or stored.
